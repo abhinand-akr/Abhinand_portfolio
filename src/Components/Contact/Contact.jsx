@@ -99,20 +99,12 @@ function Contact() {
         <div className="contact-bottom">
 
           <p className="contact-description">
-            I'm currently open to frontend development
-            opportunities, internships and interesting
-            digital projects.
+            I'm open to software development opportunities,
+            internships and collaborative projects where I can
+            contribute, learn and build useful products.
           </p>
 
           <div className="contact-links">
-
-            <a
-              href="mailto:your-email@example.com"
-              className="contact-link"
-            >
-              <span>EMAIL</span>
-              <span>↗</span>
-            </a>
 
             <a
               href="https://github.com/abhinand-akr"
@@ -125,7 +117,7 @@ function Contact() {
             </a>
 
             <a
-              href="#"
+              href="https://www.linkedin.com/in/abhinand-k-rajeevan/" target="_blank" rel="noopener noreferrer"
               className="contact-link"
             >
               <span>LINKEDIN</span>
@@ -143,7 +135,7 @@ function Contact() {
           </span>
 
           <span>
-            FRONTEND DEVELOPER // MERN
+            SOFTWARE DEVELOPER // MERN
           </span>
 
           <span>
