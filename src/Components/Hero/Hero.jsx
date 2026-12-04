@@ -211,7 +211,7 @@ function Hero() {
       <div className="hero-content">
 
         <p className="hero-eyebrow">
-          FRONTEND DEVELOPER // MERN
+          SOFTWARE DEVELOPER // MERN
         </p>
 
         <h1 className="hero-title">
