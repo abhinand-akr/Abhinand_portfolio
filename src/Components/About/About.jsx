@@ -66,11 +66,10 @@ function About() {
 
         <div className="about-bottom">
           <p className="about-text">
-            I'm Abhinand K Rajeevan, a frontend developer focused
-            on creating modern, responsive and interactive web
-            experiences. I work primarily with React and
-            JavaScript while expanding my skills across the MERN
-            stack.
+            I'm Abhinand K Rajeevan, a software developer focused on building modern, responsive
+            web applications. I work with React and JavaScript on
+            the frontend while developing my backend skills with
+            Node.js, Express and MongoDB.
           </p>
 
           <div className="about-meta">
@@ -81,7 +80,7 @@ function About() {
 
             <div>
               <span>FOCUS</span>
-              <strong>FRONTEND</strong>
+              <strong>FULL-STACK</strong>
             </div>
 
             <div>
