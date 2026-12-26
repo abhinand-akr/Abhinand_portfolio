@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import {
-  ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail,
+  ArrowDownRight, ArrowUpRight, Github, Linkedin,
   Menu, X, Code2, Layers3, BrainCircuit, TerminalSquare,
-  ExternalLink, MapPin, GraduationCap, BriefcaseBusiness
+  ExternalLink, MapPin, GraduationCap
 } from "lucide-react";
 
 const projects = [
