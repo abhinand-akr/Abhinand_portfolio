@@ -1,38 +1,37 @@
-# Abhinand K Rajeevan — Developer Portfolio
+# Abhinand K Rajeevan — Software Engineer Portfolio
 
-A cinematic, responsive developer portfolio built with React and Vite. It presents my background, technology stack, and selected web projects through a dark visual system, motion-led transitions, and project video previews.
+A minimal, responsive portfolio presenting my work across full-stack software development, applied AI, computer vision and web experiences. Built with React and Vite, with a restrained cyan visual system and lightweight interaction design.
 
-## Live Projects
+## Portfolio
 
-| Project | Description | Links |
+- **Positioning:** Software Engineer | AI & Full-Stack Development
+- **GitHub:** https://github.com/abhinand-akr
+- **LinkedIn:** https://www.linkedin.com/in/abhinand-k-rajeevan/
+
+## Selected projects
+
+| Project | Focus | Repository |
 |---|---|---|
-| The Cue Club Coventry | Interactive website experience for Cue Club Coventry | [Live demo](https://cue-club-coventry-phi.vercel.app) · [Repository](https://github.com/abhinand-akr/cue-club-coventry) |
-| English Guru | Full-stack English learning platform | [Live demo](https://english-guru-seven.vercel.app) · [Repository](https://github.com/abhinand-akr/english-guru) |
+| Wild Alert | MERN, YOLOv8 wildlife detection, real-time alerts and AI safety assistance | [GitHub](https://github.com/abhinand-akr/Wild-Alert) |
+| School Management System | Freelance full-stack platform with seven role-based portals | [GitHub](https://github.com/abhinand-akr/school-management-system) |
+| The Cue Club Coventry | Interactive web experience | [Live demo](https://cue-club-coventry-phi.vercel.app) · [GitHub](https://github.com/abhinand-akr/cue-club-coventry) |
+| English Guru | Full-stack learning platform | [Live demo](https://english-guru-seven.vercel.app) · [GitHub](https://github.com/abhinand-akr/english-guru) |
+| Object Detection & Tracking | YOLO, YOLO-World, Deep SORT, OpenCV and Streamlit | [GitHub](https://github.com/abhinand-akr/Object_Detection_Tracking) |
+| AI English Learning Assistant | AI-assisted tutoring and language practice | [GitHub](https://github.com/abhinand-akr/ai-english-learning-assistant) |
+| FAQ Chatbot | Retrieval-based FAQ matching with TF-IDF and cosine similarity | [GitHub](https://github.com/abhinand-akr/FAQ-chatbot) |
+| Language Translation Tool | React translation utility with browser speech support | [GitHub](https://github.com/abhinand-akr/Language_Translation_Tool) |
 
-## Built With
+## Built with
 
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Build tool:** Vite
-- **Animation:** GSAP and ScrollTrigger
-- **Smooth scrolling:** Lenis
-- **Icons:** lucide-react
+- React 19 and Vite
+- JavaScript, HTML and CSS
+- Lucide React icons
+- Intersection Observer for lightweight reveal and section tracking
+- Responsive CSS and reduced-motion support
 
-## Portfolio Sections
+## Run locally
 
-- **Hero:** Introduction and navigation to projects and contact
-- **About:** Background and development focus
-- **Skills:** Core technologies
-- **Projects:** Video previews, descriptions, and links to the live projects and repositories
-- **Contact:** GitHub and LinkedIn
-
-## Run Locally
-
-### Requirements
-
-- Node.js (compatible with the installed Vite version)
-- npm
-
-### Setup
+Requirements: Node.js compatible with the installed Vite version and npm.
 
 ```bash
 git clone https://github.com/abhinand-akr/Abhinand_portfolio.git
@@ -41,47 +40,21 @@ npm install
 npm run dev
 ```
 
-Vite will print the local development URL in the terminal.
-
-### Available Scripts
+## Available scripts
 
 | Command | Purpose |
 |---|---|
 | `npm run dev` | Start the local development server |
-| `npm run build` | Create a production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build |
 | `npm run lint` | Run Oxlint |
 
-## Project Structure
+## Media
 
-```text
-public/
-  Videos/
-    cue-club.mp4
-    eng-guru.mp4
-src/
-  Components/
-    About/
-    Contact/
-    Hero/
-    Navbar/
-    Preloader/
-    Projects/
-    Skills/
-  App.jsx
-  SmoothScroll.js
-  index.css
-  main.jsx
-index.html
-package.json
-```
+The Cue Club Coventry and English Guru project previews use the existing files in `public/Videos/`. Keep these asset paths intact:
 
-The project preview videos are stored in `public/Videos/` and referenced from the Projects section. Keep those asset paths intact when changing the project previews.
-
-## Connect
-
-- **GitHub:** [@abhinand-akr](https://github.com/abhinand-akr)
-- **LinkedIn:** [Abhinand K Rajeevan](https://www.linkedin.com/in/abhinand-k-rajeevan/)
+- `/Videos/cue-club.mp4`
+- `/Videos/eng-guru.mp4`
 
 ---
 
